@@ -2,6 +2,7 @@
 
 - [初始化](https://github.com/liangchenhe55/WearTools/wiki/Initialize_zh)
 - [发送数据](https://github.com/liangchenhe55/WearTools/wiki/Send_zh)
+- [接收数据](https://github.com/liangchenhe55/WearTools/wiki/Receive_zh)
 - [更新日志](https://github.com/liangchenhe55/WearTools/wiki/Change-Log_zh)
 
 # EN
