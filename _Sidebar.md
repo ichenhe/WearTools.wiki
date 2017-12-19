@@ -1,4 +1,4 @@
-# 中文
+**中文**
 
 - [初始化](https://github.com/liangchenhe55/WearTools/wiki/Initialize_zh)
 - [发送数据](https://github.com/liangchenhe55/WearTools/wiki/Send_zh)
@@ -7,6 +7,6 @@
 - [内存泄漏](https://github.com/liangchenhe55/WearTools/wiki/Memory-Leak_zh)
 - [更新日志](https://github.com/liangchenhe55/WearTools/wiki/Change-Log_zh)
 
-# EN
+**EN**
 
 - [Change Log](https://github.com/liangchenhe55/WearTools/wiki/Change-Log_en)
