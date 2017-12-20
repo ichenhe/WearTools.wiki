@@ -1,6 +1,6 @@
 Welcome to the WearTools wiki!
 
-**中文**
+# 中文
 
 - [初始化](https://github.com/liangchenhe55/WearTools/wiki/Initialize_zh)
 - [发送数据](https://github.com/liangchenhe55/WearTools/wiki/Send_zh)
@@ -9,7 +9,7 @@ Welcome to the WearTools wiki!
 - [内存泄漏](https://github.com/liangchenhe55/WearTools/wiki/Memory-Leak_zh)
 - [更新日志](https://github.com/liangchenhe55/WearTools/wiki/Change-Log_zh)
 
-**EN**
+# EN
 
 - [Initialize](https://github.com/liangchenhe55/WearTools/wiki/Initialize_en)
 - [Send](https://github.com/liangchenhe55/WearTools/wiki/Send_en)
