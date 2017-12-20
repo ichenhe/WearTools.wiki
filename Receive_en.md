@@ -23,7 +23,7 @@ WTRegister.addMessageListener(context, messageListener); // Register
 
 ## Listen DataMap
 
-Instantiate and register `WTMessageListener` to listen to Message. Here's a demo.
+Instantiate and register `WTDataListener` to listen to DataMap. Here's a demo.
 
 ```java
 WTDataListener dataListener = new WTDataListener() {
