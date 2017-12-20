@@ -9,4 +9,9 @@
 
 **EN**
 
+- Initialize
+- Send
+- Receive
+- Bothway (req/res)
+- Memory Leak
 - [Change Log](https://github.com/liangchenhe55/WearTools/wiki/Change-Log_en)
