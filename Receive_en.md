@@ -3,7 +3,7 @@
 WearTools also provides listeners. You can register them anywhere, and it will be running at the same thread, so you can refresh your UI with return calls. 
 
 **Warning! You have to implement carefully, if you are going to instantiate your listener in Activity, to prevent
- memory leak. For more information, please visit [Memory Leak](https://github.com/liangchenhe55/WearTools/wiki/Memory-Leak_zh).**
+ memory leak. For more information, please see [Memory Leak](https://github.com/liangchenhe55/WearTools/wiki/Memory-Leak_en).**
 
 ## Listen Message
 
