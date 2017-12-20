@@ -11,9 +11,9 @@ Welcome to the WearTools wiki!
 
 **EN**
 
-- Initialize
-- Send
-- Receive
-- Bothway (req/res)
-- Memory Leak
+- [Initialize](https://github.com/liangchenhe55/WearTools/wiki/Initialize_en)
+- [Send](https://github.com/liangchenhe55/WearTools/wiki/Send_en)
+- [Receive](https://github.com/liangchenhe55/WearTools/wiki/Receive_en)
+- [Bothway (req/res)](https://github.com/liangchenhe55/WearTools/wiki/Both-Way_en)
+- [Memory Leak](https://github.com/liangchenhe55/WearTools/wiki/Memory-Leak_en)
 - [Change Log](https://github.com/liangchenhe55/WearTools/wiki/Change-Log_en)
