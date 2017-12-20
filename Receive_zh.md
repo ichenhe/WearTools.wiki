@@ -22,7 +22,7 @@ WTRegister.addMessageListener(context, messageListener); //注册
 
 ## 监听 DataMap
 
-实例化并注册 `WTMessageListener` 即可实现对 Message 的监听。 下面是一个简单的 Demo:
+实例化并注册 `WTDataListener` 即可实现对 DataMap 的监听。 下面是一个简单的 Demo:
 
 ```java
 WTDataListener dataListener = new WTDataListener() {
